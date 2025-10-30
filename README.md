@@ -86,7 +86,7 @@ auth-next
 │   │   │   └── reset
 │   │   │       └── page.tsx
 │   │   ├── favicon.ico
-│   │   ├── globals.css
+│   │   ├── styles.css
 │   │   ├── layout.tsx
 │   │   ├── page.tsx
 │   │   └── (protected)
