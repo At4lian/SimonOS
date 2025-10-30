@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Inter as FontSans } from 'next/font/google';
-import './globals.css';
+import './styles.css';
 import { cn } from '@/lib/utils';
 
 const fontSans = FontSans({
@@ -23,13 +23,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang='en' suppressHydrationWarning>
-    <head />
-    <body
-      className={cn(
-        'min-h-screen bg-background font-sans antialiased overflow-hidden',
-        fontSans.variable
-      )}
-    >{children}</body>
+      <body
+        className={cn(
+          'min-h-screen overflow-hidden bg-background font-sans antialiased',
+          fontSans.variable
+        )}
+      >
+        {children}
+      </body>
     </html>
   );
 }
